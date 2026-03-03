@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University website design </title>
+    <link rel="stylesheet" href="style.css">;<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+
+</head>
+<body>
+    <section class="header">
+        <nav>
+            <a href="index.html"><img src="eduford_img/logo.png" alt=""></a>
+            <div class="nav-links"   id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="">HOME</a></li>
+                    <li><a href="">ABOUT</a></li>
+                    <li><a href="">COURSE</a></li> 
+                    <li><a href="">BLOG</a></li>
+                    <li><a href="">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars"  onclick="showMenu()"></i>
+        </nav>
+
+<div class="text-box">
+    <h1> World's  biggest university</h1>
+    <p>Making website is now one of the easiest thing in the world .
+     you just need to learn HTML, CSS ,<br>JavaScript and you are good to go 
+    </p> 
+     <a href=""  class="hero-btn">visit us to know More</a>
+</div>
+</section>
+
+<!----Footer----->
+<section class="footer">
+    <h4>About Us</h4>
+    <p>hdiuksn i ragavn shine i am vary exited to take the course in this university 
+                    they help me to compleate my bca course <br>in my life and they have gpood teacher 
+                    and mentors for us so thats why i am so exited to join this university.
+                    i recomended to all the stud</p>
+                    <div class="icons">
+                        <i class="fa fa-facebook" ></i>
+                        <i class="fa fa-instagram" ></i>
+                        <i class="fa fa-twitter" ></i>
+                        <i class="fa fa-linkedin" ></i>
+                    </div>
+                    <p>Made with <i class="fa fa-heart-o" > by easy Tutorials</i></p>
+</section>
+
+
+ <!-----------javaScript for toggle menu------>
+<script>
+    var navLinks = document.getElementById("navLinks");
+    function showMenu(){
+        navLinks.style.right ="0";
+
+    }
+    function hideMenu(){
+        navLinks.style.right ="-200px";
+    }
+    
+    
+
+</script>
+</body>
+</html>
